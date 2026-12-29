@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xgo Coding Kids — v1000.0</title>
+<!-- icon embedded as base64 data URI so single-file preview shows it; icon.webp kept in package -->
+<link rel="icon" type="image/webp" href="data:image/webp;base64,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">
+<style>
+*{box-sizing:border-box}
+:root{--accent:#67e8f9;--bg:#04060f;--panel:#0a1122;--panel2:#101a33;--line:#24365e;--text:#f8fbff;--muted:#b8c7e6;--warn:#fbbf24;--good:#34d399;--violet:#a78bfa;--pink:#f472b6}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text)}
+body{font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;font-size:15.5px;font-weight:500;line-height:1.55;letter-spacing:.015em;-webkit-font-smoothing:antialiased;padding-left:68px;background:radial-gradient(900px 500px at 85% -10%,rgba(124,58,237,.28),transparent 60%),radial-gradient(700px 420px at 0% 0%,rgba(34,211,238,.16),transparent 55%),var(--bg)}
+nav.rail{position:fixed;left:0;top:0;width:60px;height:100dvh;background:#060b18;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:6px;padding:10px 6px;overflow-y:auto;scrollbar-width:thin;z-index:10;perspective:520px}
+nav.rail button{position:relative;min-height:52px;flex:0 0 auto;transform-style:preserve-3d;color:#f8fbff;text-shadow:0 1px 3px rgba(0,0,10,.9);border:1px solid rgba(167,139,250,.55);border-radius:10px;padding:8px 2px;cursor:pointer;font:inherit;font-size:11.5px;font-weight:700;line-height:1.3;display:flex;flex-direction:column;align-items:center;gap:3px;background:radial-gradient(1.5px 1.5px at 18% 22%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 78% 16%,#bae6fd 50%,transparent 51%),radial-gradient(1.2px 1.2px at 64% 78%,#fbcfe8 50%,transparent 51%),radial-gradient(ellipse 90% 70% at 15% 0%,rgba(168,85,247,.42),transparent 60%),radial-gradient(ellipse 90% 75% at 100% 100%,rgba(236,72,153,.28),transparent 62%),linear-gradient(150deg,#1b1145,#0b1e4b 45%,#03101f);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(2,6,20,.9),inset 0 0 14px rgba(124,58,237,.35),0 3px 0 rgba(2,6,18,.95),0 7px 14px rgba(0,0,0,.5);transition:transform .22s cubic-bezier(.2,1.65,.35,1),box-shadow .22s;animation:railPopIn .48s cubic-bezier(.2,1.65,.35,1) backwards;touch-action:manipulation}
+@keyframes railPopIn{from{opacity:0;transform:translateY(12px) translateZ(-35px) rotateX(-58deg) scale(.78)}60%{opacity:1;transform:translateY(-4px) translateZ(26px) rotateX(9deg) scale(1.07)}to{opacity:1;transform:none}}
+nav.rail button .ic{font-size:20px;line-height:1;transform:translateZ(18px);filter:drop-shadow(0 0 6px rgba(125,211,252,.85))}
+@media(hover:hover){nav.rail button:hover{transform:translateY(-3px) translateZ(24px) rotateX(7deg) rotateY(-7deg) scale(1.06);border-color:#67e8f9;box-shadow:0 6px 0 rgba(2,6,18,.95),0 14px 22px rgba(0,0,0,.55),0 0 22px rgba(168,85,247,.65)}}
+nav.rail button:active{transform:translateY(2px) scale(.96)}
+nav.rail button.on{border-color:#67e8f9;transform:translateY(-2px) translateZ(18px) scale(1.04);box-shadow:0 5px 0 rgba(2,6,18,.95),0 12px 20px rgba(0,0,0,.55),0 0 24px rgba(103,232,249,.75)}
+nav.rail button.on::after{content:"";position:absolute;inset:3px -3px;border:1.5px solid rgba(103,232,249,.85);border-radius:50%;transform:rotate(-16deg) scaleY(.62);pointer-events:none;background:radial-gradient(circle 4px at 88% 18%,#fde68a 0 55%,transparent 72%);animation:orbitRing 3.2s ease-in-out infinite}
+@keyframes orbitRing{0%,100%{transform:rotate(-16deg) scaleY(.62)}50%{transform:rotate(-11deg) scaleY(.68)}}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main{max-width:980px;margin:0 auto;padding:16px 14px 40px}
+header.top{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:12px;background:radial-gradient(560px 240px at 88% -30%,rgba(168,85,247,.38),transparent 62%),linear-gradient(160deg,#14224a,var(--panel));box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.brand{position:relative;isolation:isolate;min-height:300px;perspective:900px;display:flex;flex-direction:column;justify-content:flex-end}
+.brand .xgo-watermark{position:absolute;z-index:0;left:50%;top:-16px;width:clamp(250px,68vw,390px);height:clamp(250px,68vw,390px);object-fit:cover;border-radius:50%;opacity:.30;pointer-events:none;transform:translateX(-50%);filter:saturate(1.3) brightness(1.12) drop-shadow(0 26px 28px rgba(0,0,0,.65)) drop-shadow(0 0 26px rgba(103,232,249,.5));-webkit-mask-image:radial-gradient(circle,#000 54%,transparent 81%);mask-image:radial-gradient(circle,#000 54%,transparent 81%);animation:wmFloat 8s ease-in-out infinite}
+@keyframes wmFloat{0%,100%{transform:translateX(-50%) rotateX(10deg) rotateY(-13deg)}50%{transform:translateX(-51%) translateY(-12px) rotateX(4deg) rotateY(10deg) scale(1.03)}}
+.brand>div{position:relative;z-index:2}
+.kicker{color:var(--accent);font-weight:800;letter-spacing:.14em;font-size:12px;text-transform:uppercase;text-shadow:0 1px 8px #000}
+h1{font-size:clamp(30px,7vw,52px);margin:4px 0 6px;line-height:1.08;text-transform:uppercase;background:linear-gradient(92deg,#fff 8%,#a5f3fc 38%,var(--accent) 62%,#fbbf24 105%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 12px rgba(34,211,238,.35))}
+h2{font-size:clamp(20px,4.5vw,27px);margin:0 0 10px}h3{font-size:17.5px;margin:14px 0 8px}
+.sub{color:#e2ecff;margin:0;text-shadow:0 1px 10px rgba(2,8,18,.95)}
+.badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:3px 11px;font-size:12px;font-weight:700;margin:10px 6px 0 0;position:relative;z-index:2;background:rgba(2,10,20,.55)}
+.badge.price{border-color:var(--warn);color:var(--warn)}
+.page{display:none}.page.on{display:block}
+.card{background:linear-gradient(155deg,rgba(22,34,66,.96),rgba(7,13,28,.96) 58%);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 16px 36px rgba(0,0,0,.5),inset 0 1px 0 rgba(224,242,254,.18)}
+.card p,.card li{color:#e8f0fd}.muted{color:var(--muted);line-height:1.55}
+.honest{border:1px solid var(--warn);color:#fde68a;background:rgba(251,191,36,.08);border-radius:10px;padding:12px;margin-bottom:12px}
+.parent{border:1px solid var(--good);color:#d1fae5;background:rgba(52,211,153,.08);border-radius:10px;padding:12px;margin-bottom:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button.act{background:linear-gradient(180deg,#a5f3fc,var(--accent));color:#03202b;border:0;border-radius:9px;padding:11px 14px;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 3px 0 #0e7490,0 8px 16px rgba(0,0,0,.4)}
+button.act:active{transform:translateY(2px)}
+button.ghost{background:rgba(4,12,24,.6);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:11px 14px;font:inherit;font-weight:700;cursor:pointer}
+button.ghost.on{border-color:var(--accent);color:var(--accent);box-shadow:0 0 14px rgba(103,232,249,.35)}
+figure.xgo-diagram{margin:0 0 12px;border:1px solid rgba(103,232,249,.45);border-radius:14px;padding:14px;background:rgba(4,10,22,.85)}
+figure.xgo-diagram svg{width:100%;height:auto;display:block}
+figure.xgo-diagram figcaption{color:var(--muted);margin-top:8px}
+.bar{height:12px;background:#04101a;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:10px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--good));width:0;transition:width .3s}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.tile{border:1px solid var(--line);border-radius:12px;padding:12px;background:linear-gradient(145deg,rgba(168,85,247,.16),rgba(8,18,38,.92));text-align:left;color:var(--text);font:inherit;cursor:pointer}
+.tile b{color:#fff;display:block}.tile span{color:var(--muted);display:block;margin-top:4px;font-size:13.5px}
+.tile.on{border-color:var(--accent);box-shadow:0 0 16px rgba(103,232,249,.4)}
+.detail{border:1px dashed rgba(103,232,249,.55);border-radius:12px;padding:14px;margin:12px 0;background:rgba(3,16,30,.8)}
+.detail h3{margin-top:0;color:var(--accent)}
+.big{font-size:clamp(34px,9vw,56px);font-weight:800;color:var(--accent);text-shadow:0 0 22px rgba(103,232,249,.55);overflow-wrap:anywhere;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:12px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.stat b{display:block;font-size:19px;color:var(--accent);overflow-wrap:anywhere}.stat span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+ol.steps{line-height:1.7;padding-left:22px}
+footer{color:var(--muted);font-size:13px;line-height:1.6;padding:8px 2px}
+/* builder */
+.board{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;max-width:420px;margin:12px auto}
+.cell{aspect-ratio:1;border:1px solid var(--line);border-radius:10px;background:radial-gradient(1.5px 1.5px at 30% 30%,rgba(255,255,255,.7) 50%,transparent 51%),linear-gradient(150deg,#101d3d,#071126);display:flex;align-items:center;justify-content:center;font-size:clamp(22px,7vw,34px);position:relative}
+.cell.goal{border-color:var(--warn);box-shadow:inset 0 0 14px rgba(251,191,36,.35)}
+.cell .dir{position:absolute;right:3px;top:1px;font-size:14px;color:var(--accent)}
+.palette{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+button.block{border:0;border-radius:10px;padding:12px 13px;font:inherit;font-weight:800;cursor:pointer;color:#08101f;box-shadow:0 3px 0 rgba(0,0,0,.55),0 8px 14px rgba(0,0,0,.35)}
+button.block:active{transform:translateY(2px)}
+.b-move{background:linear-gradient(180deg,#a5f3fc,#22d3ee)}.b-left{background:linear-gradient(180deg,#ddd6fe,#a78bfa)}
+.b-right{background:linear-gradient(180deg,#fbcfe8,#f472b6)}.b-repeat{background:linear-gradient(180deg,#fde68a,#fbbf24)}
+.b-say{background:linear-gradient(180deg,#a7f3d0,#34d399)}
+.program{display:flex;flex-wrap:wrap;gap:7px;min-height:52px;border:1px dashed rgba(103,232,249,.5);border-radius:12px;padding:10px;background:rgba(3,16,30,.8);margin:10px 0}
+.chip{border-radius:9px;padding:8px 10px;font-weight:800;color:#08101f;font-size:14px}
+.chip.run{outline:3px solid #fff;transform:scale(1.08)}
+.msg{border-radius:10px;padding:11px 12px;background:rgba(103,232,249,.1);border:1px solid rgba(103,232,249,.4);margin:10px 0;min-height:46px}
+.bits{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+button.bit{width:62px;height:78px;border-radius:12px;border:2px solid var(--line);background:#071126;color:var(--muted);font:inherit;font-weight:800;cursor:pointer;font-size:22px}
+button.bit small{display:block;font-size:11px;font-weight:700}
+button.bit.on{background:linear-gradient(180deg,#fde68a,#f59e0b);color:#231300;border-color:#fde68a;box-shadow:0 0 18px rgba(251,191,36,.55)}
+.quizopt{display:block;width:100%;text-align:left;margin:8px 0}
+.quizopt.right{border-color:var(--good);color:#a7f3d0}.quizopt.wrong{border-color:#f87171;color:#fecaca}
+.seqstep{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:7px 0;background:rgba(4,12,24,.55)}
+.seqstep.lit{border-color:var(--warn);box-shadow:0 0 16px rgba(251,191,36,.45);color:#fde68a}
+.starlist{font-size:26px;letter-spacing:3px;text-align:center;margin:8px 0}
+@media(max-width:640px){body{font-size:15px}.brand{min-height:320px}.brand .xgo-watermark{width:min(330px,86vw);height:min(330px,86vw);opacity:.27}}
+@media(prefers-reduced-motion:reduce){nav.rail button,.brand .xgo-watermark{animation:none!important;transition:none!important}.bar i{transition:none}}
+</style></head><body>
+<nav class="rail" aria-label="Sections">
+<button data-page="home" class="on"><span class="ic">🚀</span>Start</button>
+<button data-page="learn"><span class="ic">💡</span>Learn</button>
+<button data-page="builder"><span class="ic">🧩</span>Builder</button>
+<button data-page="challenges"><span class="ic">🏆</span>Quests</button>
+<button data-page="binary"><span class="ic">🔢</span>Binary</button>
+<button data-page="quiz"><span class="ic">🧠</span>Quiz</button>
+<button data-page="stars"><span class="ic">⭐</span>Stars</button>
+<button data-page="help"><span class="ic">❓</span>Guide</button>
+</nav>
+<main>
+<header class="top"><div class="brand">
+<img class="xgo-watermark" src="data:image/webp;base64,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" aria-hidden="true" alt="" title="AI-generated illustration — friendly robot with coding blocks, not a photograph">
+<div><div class="kicker">Coding for kids · Safe &amp; offline</div>
+<h1>Xgo Coding<br>Kids</h1>
+<p class="sub">Meet Byte the robot! Learn what coding is, snap together command blocks, guide Byte to the star, crack secret binary numbers and earn progress stars.</p>
+<span class="badge">v1000.0</span><span class="badge price">Subscription: A$20/month</span><span class="badge">By Joel Garland</span><span class="badge">Learning toy — not a full coding course</span>
+</div></div><section id="xgo-subscribe" aria-label="Subscribe with Stripe or PayPal" style="max-width:960px;margin:14px auto;padding:14px 16px;border:1px solid rgba(255,201,71,.55);border-radius:16px;background:rgba(10,22,40,.88);color:#eef6ff;text-align:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+<a href="https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00" target="_blank" rel="noopener noreferrer" data-xgo-payment-provider="stripe" title="Subscribe safely on Stripe — A$20/month" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#635bff;color:#fff;font-weight:800;cursor:pointer;opacity:1;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;box-sizing:border-box">💳 Subscribe with Stripe — A$20/month</a>
+<button type="button" disabled aria-disabled="true" data-xgo-payment-provider="paypal" title="PayPal subscription checkout is being set up" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#ffc439;color:#111;font-weight:800;cursor:not-allowed;opacity:.75">🅿️ Subscribe with PayPal — A$20/month</button>
+</div>
+<p style="margin:10px 0 0;font-size:13px;line-height:1.45;color:#cfe3ff">Subscription only — software package + app included in the A$20/month subscription. Stripe checkout is live — tap Subscribe with Stripe to pay safely on Stripe. PayPal checkout is still being set up, so that button is not live yet and takes no payment. Pay only on Stripe checkout (or PayPal once live) — never by bank transfer, gift card or code — and cancel any time with Stripe or PayPal. No card details are entered in this app.</p>
+</section>
+</header>
+
+<div class="honest"><b>Honest limits — read this first:</b> This is a <b>learning toy</b> for first coding ideas. It is <b>not a full coding course</b> and does not teach a real programming language like Python or JavaScript. There is <b>no chat</b>, <b>no external links</b> and <b>no personal data collection</b> — progress stars are saved only in this browser (localStorage). Nothing is sent anywhere.</div>
+
+<section class="page on" id="page-home">
+<div class="card"><h2>👋 What is coding?</h2>
+<p><b>Coding</b> means giving a computer a list of clear instructions, in the right order, so it knows exactly what to do. Computers are very fast, but they are not mind-readers — they only do what the instructions say!</p>
+<p>Think of a recipe: “1. Crack the egg. 2. Stir. 3. Cook.” If the steps are muddled, the pancake goes wrong. Code is like a recipe for a computer, a game, a robot — or for Byte, our robot friend. 🤖</p>
+<div class="stats">
+<div class="stat"><b id="homeStars">0</b><span>Stars earned</span></div>
+<div class="stat"><b>8</b><span>Quiz questions</span></div>
+<div class="stat"><b>6</b><span>Robot quests</span></div>
+<div class="stat"><b>0</b><span>Chats or links</span></div>
+</div></div>
+<div class="card"><h2>🎮 Pick your adventure</h2>
+<div class="grid">
+<button class="tile" data-goto="learn"><b>💡 Learn the big ideas</b><span>Sequences, loops and conditions, with mini demos you can tap.</span></button>
+<button class="tile" data-goto="builder"><b>🧩 Block Builder</b><span>Snap Move, Turn and Repeat blocks together and run Byte on the grid.</span></button>
+<button class="tile" data-goto="challenges"><b>🏆 Robot Quests</b><span>Six mini challenges, from first steps to the Rocket Maze.</span></button>
+<button class="tile" data-goto="binary"><b>🔢 Binary numbers</b><span>Computers count with just 0 and 1. Flip the bits to make numbers!</span></button>
+<button class="tile" data-goto="quiz"><b>🧠 Coding Quiz</b><span>Eight questions. Score 6 or more to earn a star.</span></button>
+<button class="tile" data-goto="stars"><b>⭐ My Stars</b><span>See your progress stars and badges.</span></button>
+</div></div>
+<div class="parent"><b>👨‍👩‍👧 Parent note:</b> Xgo Coding Kids is a self-contained, offline learning toy. It has no chat, no external links, no adverts, no accounts and asks for no personal information. The only thing saved is progress stars in this browser's localStorage, which you can clear any time on the Stars page. It introduces first ideas (sequence, loop, condition, binary) — it is not a full coding course and does not replace school or supervised learning.</div>
+</section>
+
+<section class="page" id="page-learn">
+<div class="card"><h2>1️⃣ Sequences — steps in order</h2>
+<p>A <b>sequence</b> is instructions done one after another, in order. Order matters: you put socks on <i>before</i> shoes!</p>
+<figure class="xgo-diagram"><svg viewBox="0 0 640 120" role="img" aria-label="Sequence diagram: step 1 then step 2 then step 3 then step 4"><title>Sequence</title>
+<g font-size="15" font-weight="bold" text-anchor="middle">
+<rect x="10" y="35" width="130" height="56" rx="14" fill="#0b1e3d" stroke="#22d3ee" stroke-width="2"/><text x="75" y="68" fill="#f8fbff">1 · Wake up</text>
+<text x="155" y="70" fill="#fbbf24" font-size="26">›</text>
+<rect x="170" y="35" width="130" height="56" rx="14" fill="#0b1e3d" stroke="#a78bfa" stroke-width="2"/><text x="235" y="68" fill="#f8fbff">2 · Brush teeth</text>
+<text x="315" y="70" fill="#fbbf24" font-size="26">›</text>
+<rect x="330" y="35" width="130" height="56" rx="14" fill="#0b1e3d" stroke="#f472b6" stroke-width="2"/><text x="395" y="68" fill="#f8fbff">3 · Eat breakfast</text>
+<text x="475" y="70" fill="#fbbf24" font-size="26">›</text>
+<rect x="490" y="35" width="130" height="56" rx="14" fill="#0b1e3d" stroke="#34d399" stroke-width="2"/><text x="555" y="68" fill="#f8fbff">4 · Go to school</text>
+</g></svg><figcaption>A sequence runs top to bottom, first step first. Swap steps 2 and 4 and the morning goes very wrong!</figcaption></figure>
+<div id="seqSteps">
+<div class="seqstep">🥚 1. Crack the egg into the bowl</div>
+<div class="seqstep">🥄 2. Stir the mixture</div>
+<div class="seqstep">🍳 3. Pour it into the pan</div>
+<div class="seqstep">🥞 4. Flip the pancake — yum!</div>
+</div>
+<div class="row"><button class="act" id="seqPlay">▶ Play the sequence</button><button class="ghost" id="seqReset">Reset</button></div>
+<p class="muted" id="seqMsg">Tap Play and watch each step light up in order.</p></div>
+
+<div class="card"><h2>2️⃣ Loops — repeat, repeat, repeat</h2>
+<p>A <b>loop</b> repeats instructions so you don't have to write them again and again. Instead of “clap, clap, clap, clap, clap”, coders write <b>“repeat 5 times: clap”</b>.</p>
+<figure class="xgo-diagram"><svg viewBox="0 0 640 130" role="img" aria-label="Loop diagram: repeat clap five times, arrow loops back"><title>Loop</title>
+<g font-size="15" font-weight="bold" text-anchor="middle">
+<rect x="220" y="40" width="200" height="56" rx="14" fill="#0b1e3d" stroke="#fbbf24" stroke-width="2"/><text x="320" y="73" fill="#f8fbff">👏 Clap!</text>
+<path d="M420 55 C 500 10, 140 10, 218 52" fill="none" stroke="#fbbf24" stroke-width="3" marker-end="url(#arr)"/>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 z" fill="#fbbf24"/></marker></defs>
+<text x="320" y="24" fill="#fde68a">repeat 5 times</text>
+</g></svg><figcaption>The arrow goes back to the start — that is the loop. In the Builder, the Repeat ×3 block loops the block above it.</figcaption></figure>
+<div class="big" id="loopCount">👏 × 0</div>
+<div class="row"><button class="act" id="loopPlay">▶ Run loop: repeat 5 × clap</button><button class="ghost" id="loopReset">Reset</button></div>
+<p class="muted" id="loopMsg">One short instruction, five claps. That is the power of a loop!</p></div>
+
+<div class="card"><h2>3️⃣ Conditions — if this, then that</h2>
+<p>A <b>condition</b> lets code make a choice: <b>IF</b> something is true, <b>THEN</b> do one thing, <b>ELSE</b> do something else. Like: “IF it is raining, take an umbrella, ELSE wear sunglasses.”</p>
+<figure class="xgo-diagram"><svg viewBox="0 0 640 170" role="img" aria-label="Condition diagram: if raining take umbrella else wear sunglasses"><title>Condition</title>
+<g font-size="15" font-weight="bold" text-anchor="middle">
+<polygon points="320,15 440,70 320,125 200,70" fill="#0b1e3d" stroke="#67e8f9" stroke-width="2"/>
+<text x="320" y="66" fill="#f8fbff">Is it raining?</text><text x="320" y="88" fill="#b8c7e6" font-size="13">IF … THEN … ELSE</text>
+<text x="150" y="60" fill="#34d399">YES ›</text><text x="490" y="60" fill="#f472b6">‹ NO</text>
+<rect x="20" y="95" width="190" height="52" rx="14" fill="#0b1e3d" stroke="#34d399" stroke-width="2"/><text x="115" y="127" fill="#f8fbff">☂️ Take an umbrella</text>
+<rect x="430" y="95" width="190" height="52" rx="14" fill="#0b1e3d" stroke="#f472b6" stroke-width="2"/><text x="525" y="127" fill="#f8fbff">🕶️ Wear sunglasses</text>
+</g></svg><figcaption>The diamond is the question. The answer picks the path.</figcaption></figure>
+<div class="row"><button class="ghost" id="weatherRain">🌧️ Make it rain</button><button class="ghost" id="weatherSun">☀️ Make it sunny</button></div>
+<div class="msg" id="weatherMsg">Pick the weather and see what the condition chooses.</div></div>
+
+<div class="card"><h2>🐛 Bugs, variables &amp; algorithms</h2>
+<p><b>Algorithm</b> — a step-by-step plan to solve a problem. Your Builder program is an algorithm for Byte!</p>
+<p><b>Variable</b> — a named box that stores a value that can change, like <b>score</b>. Try it:</p>
+<div class="row"><button class="act" id="varPlus">⭐ score = score + 1</button><button class="ghost" id="varReset">score = 0</button></div>
+<div class="msg" id="varMsg">score box holds: <b>0</b></div>
+<p><b>Bug</b> — a mistake in code. <b>Debugging</b> means finding and fixing it. Spot the bug: Byte must move forward 3 squares. Which program is buggy?</p>
+<div class="row">
+<button class="ghost bugopt" data-bug="0">Move, Move, Move</button>
+<button class="ghost bugopt" data-bug="1">Move, Turn left, Move</button>
+<button class="ghost bugopt" data-bug="2">Repeat ×3 after Move</button>
+</div>
+<div class="msg" id="bugMsg">Tap the buggy program.</div>
+<div class="row"><button class="act" data-goto="builder">🧩 Now try the Builder</button></div></div>
+</section>
+
+<section class="page" id="page-builder">
+<div class="card"><h2>🧩 Block Builder — guide Byte to the star!</h2>
+<p class="muted" id="builderMode">Free play: build any program, then press Run. The arrow on Byte shows which way Byte is facing.</p>
+<div class="board" id="board" aria-label="Robot grid"></div>
+<div class="msg" id="builderMsg">Add blocks below, then press ▶ Run.</div>
+<h3>Tap blocks to add them to your program</h3>
+<div class="palette">
+<button class="block b-move" data-block="move">⬆ Move forward</button>
+<button class="block b-left" data-block="left">↩ Turn left</button>
+<button class="block b-right" data-block="right">↪ Turn right</button>
+<button class="block b-repeat" data-block="repeat">🔁 Repeat ×3</button>
+<button class="block b-say" data-block="say">💬 Say hello</button>
+</div>
+<p class="muted"><b>Repeat ×3</b> loops the block just above it, so that block runs 3 times in total. Example: Move, Repeat ×3 = move 3 squares.</p>
+<h3>Your program</h3>
+<div class="program" id="program"><span class="muted">No blocks yet — tap a block above!</span></div>
+<div class="row">
+<button class="act" id="runBtn">▶ Run</button>
+<button class="ghost" id="stepBtn">👣 Step once</button>
+<button class="ghost" id="undoBtn">↩ Undo block</button>
+<button class="ghost" id="clearBtn">🗑 Clear</button>
+<button class="ghost" id="resetBtn">🤖 Reset Byte</button>
+<button class="ghost" id="newStarBtn">⭐ New star spot</button>
+<button class="ghost" id="freeBtn">🎲 Free play</button>
+</div>
+<div class="stats">
+<div class="stat"><b id="statBlocks">0</b><span>Blocks</span></div>
+<div class="stat"><b id="statRuns">0</b><span>Runs</span></div>
+<div class="stat"><b id="statStarsGot">0</b><span>Stars reached</span></div>
+</div></div>
+</section>
+
+<section class="page" id="page-challenges">
+<div class="card"><h2>🏆 Robot Quests</h2>
+<p class="muted">Pick a quest, then build the program in the Builder. Reach the star to earn a progress star. Rocks 🪨 block Byte — plan around them! Stuck? Every quest has a hint.</p>
+<div class="grid" id="questGrid"></div>
+<div class="detail" id="questDetail"><h3>Pick a quest above</h3><p class="muted">Quest 1 is a great first try.</p></div>
+</div>
+</section>
+
+<section class="page" id="page-binary">
+<div class="card"><h2>🔢 Binary — how computers count</h2>
+<p>Computers store everything — numbers, letters, pictures, songs — using only two symbols: <b>0</b> (off) and <b>1</b> (on). That is <b>binary</b>. Each 0 or 1 is called a <b>bit</b>.</p>
+<p>Each bit is worth double the one to its right: <b>16, 8, 4, 2, 1</b>. Flip bits on and add up their values. For example, <b>00101</b> = 4 + 1 = <b>5</b>, and <b>01010</b> = 8 + 2 = <b>10</b>.</p>
+<div class="bits" id="bits"></div>
+<div class="big" id="bitTotal">0</div>
+<p class="muted" style="text-align:center" id="bitExplain">All bits off = 0. Tap a bit to turn it on!</p>
+<div class="row" style="justify-content:center">
+<button class="ghost" id="bitsClear">All off (0)</button>
+<button class="ghost" id="bitsAll">All on (31)</button>
+<button class="ghost" id="bitsCount">▶ Count 0 to 10</button>
+</div></div>
+<div class="card"><h2>🎯 Binary challenge</h2>
+<p>Make the number <b id="binTarget" style="color:var(--warn);font-size:20px">5</b> with the bits above, then check. Make 3 different target numbers to earn a star!</p>
+<div class="row"><button class="act" id="binCheck">✓ Check my number</button><button class="ghost" id="binNext">Next target ›</button></div>
+<div class="msg" id="binMsg">Flip the bits, then press Check.</div>
+<p class="muted">Letters work the same way: computers give each letter a number. In one common code, <b>A = 65</b> and <b>B = 66</b> — and those numbers are stored in binary too. A photo is millions of tiny coloured dots, each stored as binary numbers!</p>
+<div class="row"><button class="act" data-goto="quiz">🧠 Ready for the quiz?</button></div></div>
+</section>
+
+<section class="page" id="page-quiz">
+<div class="card"><h2>🧠 Coding Quiz</h2>
+<p class="muted">Eight questions about sequences, loops, conditions and binary. Score 6 or more to earn a star.</p>
+<div id="quizBox"></div>
+<div class="row"><button class="ghost" id="quizRestart">↻ Restart quiz</button><button class="act" data-goto="stars">⭐ See my stars</button></div>
+</div>
+</section>
+
+<section class="page" id="page-stars">
+<div class="card"><h2>⭐ My progress stars</h2>
+<div class="big" id="starTotal">0 ⭐</div>
+<div class="starlist" id="starRow">☆☆☆☆☆☆☆☆☆☆</div>
+<div class="bar"><i id="starBar"></i></div>
+<p class="muted" id="starText">Earn stars by finishing quests, the binary challenge, the quiz and your first Builder run. Stars are saved only in this browser.</p>
+<div id="starList"></div>
+<div class="row">
+<button class="act" data-goto="challenges">🏆 Do a quest</button>
+<button class="ghost" id="resetProgress">🗑 Reset my stars</button>
+</div>
+<div class="msg" id="resetMsg">Resetting clears stars saved in this browser only.</div>
+</div>
+</section>
+
+<section class="page" id="page-help">
+<figure class="xgo-diagram" aria-label="How Xgo Coding Kids works diagram"><h3>🧩 How it works — picture guide</h3>
+<svg viewBox="0 0 640 170" role="img" aria-label="Step flow: Learn an idea, Snap blocks together, Run your program, Earn a star"><title>Xgo Coding Kids step flow</title>
+<text x="320" y="30" text-anchor="middle" fill="#bae6fd" font-size="17" font-weight="bold">Coding Kids: 4 easy steps</text>
+<g><rect x="10" y="55" width="140" height="86" rx="16" fill="#0b1e3d" stroke="#67e8f9" stroke-width="2"/><circle cx="80" cy="82" r="17" fill="#7c3aed"/><text x="80" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">1</text><text x="80" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Learn an idea</text></g>
+<text x="160" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="170" y="55" width="140" height="86" rx="16" fill="#0b1e3d" stroke="#67e8f9" stroke-width="2"/><circle cx="240" cy="82" r="17" fill="#7c3aed"/><text x="240" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">2</text><text x="240" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Snap blocks</text></g>
+<text x="320" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="330" y="55" width="140" height="86" rx="16" fill="#0b1e3d" stroke="#67e8f9" stroke-width="2"/><circle cx="400" cy="82" r="17" fill="#7c3aed"/><text x="400" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">3</text><text x="400" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Run program</text></g>
+<text x="480" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="490" y="55" width="140" height="86" rx="16" fill="#0b1e3d" stroke="#67e8f9" stroke-width="2"/><circle cx="560" cy="82" r="17" fill="#7c3aed"/><text x="560" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">4</text><text x="560" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Earn a star</text></g>
+</svg><figcaption>Follow steps 1 to 4. Honest caption: this picture shows how the app works — it is a learning toy, not a full coding course, and Byte only moves inside this app.</figcaption></figure>
+
+<div class="card"><h2>❓ Guide &amp; help</h2>
+<ol class="steps">
+<li><b>Start</b> — what coding is, in plain words.</li>
+<li><b>Learn</b> — sequences, loops and conditions with diagrams and tap-to-try demos, plus bugs and variables.</li>
+<li><b>Builder</b> — tap Move / Turn / Repeat / Say hello blocks, then Run or Step once. Undo and Clear fix mistakes — debugging is part of coding!</li>
+<li><b>Quests</b> — six mini challenges that load into the Builder. Reach the star to earn a progress star.</li>
+<li><b>Binary</b> — flip 0/1 bits worth 16, 8, 4, 2, 1 to make numbers.</li>
+<li><b>Quiz &amp; Stars</b> — answer questions and watch your stars grow.</li>
+</ol>
+<h3>Builder tips</h3>
+<ul>
+<li>The small arrow on Byte shows the facing direction. Move forward goes that way.</li>
+<li><b>Repeat ×3</b> repeats the block above it, so that block runs 3 times in total.</li>
+<li>If Byte bumps a rock or the edge, the program stops — change the blocks and run again. That is debugging!</li>
+<li>Use <b>Step once</b> to run one block at a time and see exactly what happens.</li>
+</ul>
+<div class="row">
+<button class="act" data-goto="builder">🧩 Open the Builder</button>
+<button class="ghost" data-goto="learn">💡 Back to Learn</button>
+<button class="ghost" data-goto="home">🚀 Back to Start</button>
+</div></div>
+
+<div class="parent"><b>👨‍👩‍👧 Parent note:</b> Xgo Coding Kids is a self-contained, offline learning toy for first coding ideas. There is <b>no chat</b>, <b>no external links</b>, no adverts, no accounts and <b>no personal data collection</b> — it never asks for a name, age, photo or location. Progress stars are saved only in this browser (localStorage) and can be cleared on the Stars page. Content is educational and kid-safe; an adult nearby is always a good idea for younger children. <b>Honest limit:</b> this is a learning toy, not a full coding course, and it does not teach a real programming language.</div>
+
+<div class="card"><h2>ℹ️ About</h2>
+<p>Xgo Coding Kids v1000.0 · Subscription: A$20/month · By Joel Garland.</p>
+<p class="muted">The robot picture at the top is an <b>AI-generated illustration — not a photograph</b>. Works offline as a single file. Reduced-motion settings are respected: animations calm down and Byte steps quickly without bouncing.</p>
+</div>
+</section>
+
+<footer>© 2026 Joel Garland / Xgo — All Rights Reserved. Xgo Coding Kids v1000.0 · Subscription: A$20/month · By Joel Garland. Learning toy — not a full coding course. No chat, no external links, no personal data collection. Progress stars stay in this browser. Top picture: AI-generated illustration, not a photograph.</footer>
+</main>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const delay=reduced?60:560;
+function showPage(p){
+  $$(".page").forEach(el=>el.classList.toggle("on",el.id==="page-"+p));
+  $$("nav.rail button").forEach(b=>b.classList.toggle("on",b.dataset.page===p));
+  window.scrollTo(0,0);
+}
+$$("nav.rail button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+$$("[data-goto]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.goto)));
+
+/* ---- progress stars (localStorage only) ---- */
+const STAR_DEFS=[
+ ["first-run","🚀 First program run"],["quest-1","🏆 Quest 1: Star Steps"],["quest-2","🏆 Quest 2: Corner Turn"],
+ ["quest-3","🏆 Quest 3: Loop Lane"],["quest-4","🏆 Quest 4: Around the Rock"],["quest-5","🏆 Quest 5: Zigzag"],
+ ["quest-6","🏆 Quest 6: Rocket Maze"],["binary","🔢 Binary star (3 targets)"],["quiz","🧠 Quiz star (6+ correct)"],
+ ["free-star","⭐ Free-play star reached"]];
+let stars={};
+try{stars=JSON.parse(localStorage.getItem("xgoCodingKidsStars")||"{}")}catch(e){stars={}}
+function saveStars(){try{localStorage.setItem("xgoCodingKidsStars",JSON.stringify(stars))}catch(e){}}
+function award(id){if(!stars[id]){stars[id]=1;saveStars();renderStars();try{renderQuests()}catch(e){}return true}return false}
+function starCount(){return STAR_DEFS.filter(d=>stars[d[0]]).length}
+function renderStars(){
+  const n=starCount();
+  $("#homeStars").textContent=n;
+  $("#starTotal").textContent=n+" ⭐";
+  $("#starRow").textContent="★".repeat(n)+"☆".repeat(STAR_DEFS.length-n);
+  $("#starBar").style.width=(n/STAR_DEFS.length*100)+"%";
+  $("#starText").textContent=n===STAR_DEFS.length?"🎉 Amazing — every star earned! You are a coding superstar!":
+    "You have "+n+" of "+STAR_DEFS.length+" stars. Earn more with quests, binary, the quiz and Builder runs. Stars are saved only in this browser.";
+  $("#starList").innerHTML=STAR_DEFS.map(d=>'<div class="seqstep'+(stars[d[0]]?" lit":"")+'">'+(stars[d[0]]?"⭐":"☆")+" "+d[1]+"</div>").join("");
+}
+let resetArmed=false;
+$("#resetProgress").addEventListener("click",()=>{
+  if(!resetArmed){resetArmed=true;$("#resetMsg").textContent="Tap Reset again to clear all stars saved in this browser.";return}
+  stars={};saveStars();renderStars();resetArmed=false;
+  $("#resetMsg").textContent="Stars cleared. Fresh start — good luck, coder!";
+});
+
+/* ---- Learn demos ---- */
+let seqTimer=null;
+$("#seqPlay").addEventListener("click",()=>{
+  const steps=$$("#seqSteps .seqstep");let i=0;
+  steps.forEach(s=>s.classList.remove("lit"));clearInterval(seqTimer);
+  $("#seqMsg").textContent="Running the sequence…";
+  seqTimer=setInterval(()=>{
+    if(i>0)steps[i-1].classList.remove("lit");
+    if(i>=steps.length){clearInterval(seqTimer);$("#seqMsg").textContent="✅ Sequence finished — pancake ready! Order matters.";return}
+    steps[i].classList.add("lit");i++;
+  },reduced?120:750);
+});
+$("#seqReset").addEventListener("click",()=>{
+  clearInterval(seqTimer);$$("#seqSteps .seqstep").forEach(s=>s.classList.remove("lit"));
+  $("#seqMsg").textContent="Tap Play and watch each step light up in order.";
+});
+let loopTimer=null;
+$("#loopPlay").addEventListener("click",()=>{
+  let n=0;clearInterval(loopTimer);$("#loopCount").textContent="👏 × 0";
+  loopTimer=setInterval(()=>{
+    n++;$("#loopCount").textContent="👏 × "+n;
+    $("#loopMsg").textContent="Loop turn "+n+" of 5…";
+    if(n>=5){clearInterval(loopTimer);$("#loopMsg").textContent="✅ Loop finished: repeat 5 times did 5 claps with one short instruction!";}
+  },reduced?120:600);
+});
+$("#loopReset").addEventListener("click",()=>{
+  clearInterval(loopTimer);$("#loopCount").textContent="👏 × 0";
+  $("#loopMsg").textContent="One short instruction, five claps. That is the power of a loop!";
+});
+$("#weatherRain").addEventListener("click",()=>{$("#weatherMsg").innerHTML="🌧️ IF raining is <b>true</b> → THEN take an umbrella ☂️";});
+$("#weatherSun").addEventListener("click",()=>{$("#weatherMsg").innerHTML="☀️ IF raining is <b>false</b> → ELSE wear sunglasses 🕶️";});
+let score=0;
+$("#varPlus").addEventListener("click",()=>{score++;$("#varMsg").innerHTML="score box holds: <b>"+score+"</b> — the variable changed!";});
+$("#varReset").addEventListener("click",()=>{score=0;$("#varMsg").innerHTML="score box holds: <b>0</b>";});
+$$(".bugopt").forEach(b=>b.addEventListener("click",()=>{
+  $("#bugMsg").innerHTML=b.dataset.bug==="1"
+    ?"🎉 Correct! “Move, Turn left, Move” turns Byte away, so Byte only moves forward 1 square then sideways. That is the bug — great debugging!"
+    :"🤔 That program actually works: it moves Byte forward 3 squares. Try another one!";
+}));
+
+/* ---- Block Builder ---- */
+const SIZE=6, DIRS=[[0,-1],[1,0],[0,1],[-1,0]], ARROWS=["⬆","➡","⬇","⬅"];
+const BLOCK_LABEL={move:"⬆ Move",left:"↩ Turn left",right:"↪ Turn right",repeat:"🔁 Repeat ×3",say:"💬 Say hello"};
+let start={x:0,y:5,dir:0}, goal={x:0,y:2}, rocks=[], pos={...start};
+let program=[], running=false, stepIdx=0, runs=0, starsGot=0, activeQuest=null;
+const key=(x,y)=>x+","+y;
+function drawBoard(){
+  let html="";
+  for(let y=0;y<SIZE;y++)for(let x=0;x<SIZE;x++){
+    const isGoal=x===goal.x&&y===goal.y, isRock=rocks.includes(key(x,y)), isBot=x===pos.x&&y===pos.y;
+    html+='<div class="cell'+(isGoal?" goal":"")+'">'+(isBot?"🤖":isRock?"🪨":isGoal?"⭐":"")+(isBot?'<span class="dir">'+ARROWS[pos.dir]+"</span>":"")+"</div>";
+  }
+  $("#board").innerHTML=html;
+}
+function drawProgram(hi){
+  $("#program").innerHTML=program.length
+    ?program.map((b,i)=>'<span class="chip b-'+b+(i===hi?" run":"")+'">'+(i+1)+". "+BLOCK_LABEL[b]+"</span>").join("")
+    :'<span class="muted">No blocks yet — tap a block above!</span>';
+  $("#statBlocks").textContent=program.length;
+}
+function builderMsg(t){$("#builderMsg").innerHTML=t}
+function resetBot(){pos={...start};stepIdx=0;drawBoard();drawProgram(-1)}
+$$("[data-block]").forEach(b=>b.addEventListener("click",()=>{
+  if(running)return;
+  if(program.length>=24){builderMsg("🧱 Program is full (24 blocks max). Run it, or Undo a block.");return}
+  program.push(b.dataset.block);stepIdx=0;drawProgram(-1);
+  builderMsg("Added <b>"+BLOCK_LABEL[b.dataset.block]+"</b>. Program has "+program.length+" block(s).");
+}));
+$("#undoBtn").addEventListener("click",()=>{
+  if(running)return;
+  const b=program.pop();stepIdx=0;drawProgram(-1);
+  builderMsg(b?"Removed <b>"+BLOCK_LABEL[b]+"</b>.":"Nothing to undo — program is empty.");
+});
+$("#clearBtn").addEventListener("click",()=>{
+  if(running)return;program=[];stepIdx=0;resetBot();builderMsg("Program cleared. Fresh start!");
+});
+$("#resetBtn").addEventListener("click",()=>{if(running)return;resetBot();builderMsg("🤖 Byte is back at the start, facing "+ARROWS[pos.dir]+".")});
+function expand(){
+  const out=[];
+  program.forEach((b,i)=>{
+    if(b==="repeat"){const prev=out[out.length-1];if(prev){out.push({b:prev.b,src:i});out.push({b:prev.b,src:i})}}
+    else out.push({b:b,src:i});
+  });
+  return out;
+}
+function doStep(step){
+  if(step.b==="left"){pos.dir=(pos.dir+3)%4;return "↩ Byte turned left, now facing "+ARROWS[pos.dir]+"."}
+  if(step.b==="right"){pos.dir=(pos.dir+1)%4;return "↪ Byte turned right, now facing "+ARROWS[pos.dir]+"."}
+  if(step.b==="say"){return "💬 Byte says: “Hello, coder!”"}
+  const nx=pos.x+DIRS[pos.dir][0], ny=pos.y+DIRS[pos.dir][1];
+  if(nx<0||ny<0||nx>=SIZE||ny>=SIZE)return "bump-edge";
+  if(rocks.includes(key(nx,ny)))return "bump-rock";
+  pos.x=nx;pos.y=ny;return "⬆ Byte moved forward.";
+}
+function finishCheck(){
+  if(pos.x===goal.x&&pos.y===goal.y){
+    starsGot++;$("#statStarsGot").textContent=starsGot;
+    let extra="";
+    if(activeQuest){if(award("quest-"+activeQuest))extra=" ⭐ New progress star earned!";}
+    else if(award("free-star"))extra=" ⭐ New progress star earned!";
+    builderMsg("🎉 Byte reached the star! Great coding!"+extra+" Try a quest, or tap New star spot.");
+    return true;
+  }
+  builderMsg("Program finished. Byte did not reach the star yet — debug it: change a block and run again. You can do it! 💪");
+  return false;
+}
+$("#runBtn").addEventListener("click",()=>{
+  if(running)return;
+  if(!program.length){builderMsg("Add some blocks first, then press Run.");return}
+  const steps=expand();
+  if(!steps.length){builderMsg("🔁 Repeat needs a block above it to repeat. Add Move first, then Repeat ×3.");return}
+  running=true;resetBot();runs++;$("#statRuns").textContent=runs;award("first-run");
+  let i=0;builderMsg("▶ Running your program…");
+  const tick=()=>{
+    if(i>=steps.length){running=false;drawProgram(-1);finishCheck();return}
+    drawProgram(steps[i].src);
+    const r=doStep(steps[i]);drawBoard();i++;
+    if(r==="bump-edge"||r==="bump-rock"){
+      running=false;drawProgram(-1);
+      builderMsg(r==="bump-rock"?"🪨 Bump! A rock blocked Byte, so the program stopped. Debug: turn or go around the rock, then run again."
+        :"🧱 Bump! Byte hit the edge of the grid, so the program stopped. Debug: check your turns and moves, then run again.");
+      return;
+    }
+    builderMsg(r+" (step "+i+" of "+steps.length+")");
+    setTimeout(tick,delay);
+  };
+  setTimeout(tick,delay);
+});
+$("#stepBtn").addEventListener("click",()=>{
+  if(running)return;
+  const steps=expand();
+  if(!steps.length){builderMsg("Add blocks first — Step once runs one block at a time.");return}
+  if(stepIdx===0){resetBot();award("first-run")}
+  if(stepIdx>=steps.length){builderMsg("All steps done. Press Reset Byte to step through again.");return}
+  drawProgram(steps[stepIdx].src);
+  const r=doStep(steps[stepIdx]);drawBoard();stepIdx++;
+  if(r==="bump-edge"||r==="bump-rock"){
+    builderMsg(r==="bump-rock"?"🪨 Bump! A rock blocked Byte. Press Reset Byte, debug your blocks, and try again."
+      :"🧱 Bump! Byte hit the edge. Press Reset Byte, debug your blocks, and try again.");
+    stepIdx=steps.length;return;
+  }
+  builderMsg(r+" (step "+stepIdx+" of "+steps.length+")");
+  if(stepIdx>=steps.length)finishCheck();
+});
+function freePlay(newStar){
+  activeQuest=null;start={x:0,y:5,dir:0};rocks=[];
+  if(newStar||goal.x===0&&goal.y===2){
+    do{goal={x:Math.floor(Math.random()*SIZE),y:Math.floor(Math.random()*SIZE)}}
+    while((goal.x===start.x&&goal.y===start.y));
+  }
+  $("#builderMode").textContent="Free play: build any program, then press Run. The arrow on Byte shows which way Byte is facing.";
+  resetBot();
+}
+$("#newStarBtn").addEventListener("click",()=>{if(running)return;freePlay(true);builderMsg("⭐ New star spot! Build a program to reach it.")});
+$("#freeBtn").addEventListener("click",()=>{if(running)return;freePlay(true);builderMsg("🎲 Free play! No quest — just experiment.")});
+
+/* ---- Quests ---- */
+const QUESTS=[
+ {id:1,name:"Star Steps",desc:"Byte faces up. The star is 3 squares ahead.",start:{x:0,y:5,dir:0},goal:{x:0,y:2},rocks:[],hint:"Move, Move, Move — or Move then Repeat ×3!"},
+ {id:2,name:"Corner Turn",desc:"Byte faces right. Go right 2, then up 2 to the star.",start:{x:0,y:5,dir:1},goal:{x:2,y:3},rocks:[],hint:"Move, Move, Turn left (now facing up), Move, Move."},
+ {id:3,name:"Loop Lane",desc:"The star is 5 squares straight ahead. Use a loop to save blocks!",start:{x:0,y:5,dir:0},goal:{x:0,y:0},rocks:[],hint:"Move, Repeat ×3 (that's 3 moves), then Move, Move = 5 moves."},
+ {id:4,name:"Around the Rock",desc:"A rock blocks the direct path. Go around it!",start:{x:1,y:5,dir:0},goal:{x:1,y:2},rocks:["1,3"],hint:"Turn right, Move, Turn left, Move, Move, Move, Turn left, Move."},
+ {id:5,name:"Zigzag",desc:"Zigzag up and right to the star. Mind the rocks!",start:{x:0,y:5,dir:1},goal:{x:4,y:1},rocks:["1,3","3,4","5,3"],hint:"Move, Move, Turn left, Move, Move, Turn right, Move, Move, Turn left, Move, Move."},
+ {id:6,name:"Rocket Maze",desc:"The big one! Weave past the rock walls to the top corner star.",start:{x:0,y:5,dir:0},goal:{x:5,y:0},rocks:["1,4","1,3","1,2","3,4","3,3","3,2"],hint:"Go up the left edge to the top, turn right, then Move + Repeat ×3 + Move, Move along the top."}
+];
+function renderQuests(){
+  $("#questGrid").innerHTML=QUESTS.map(q=>
+    '<button class="tile" data-quest="'+q.id+'"><b>'+(stars["quest-"+q.id]?"⭐":"🏆")+" Quest "+q.id+": "+q.name+"</b><span>"+q.desc+"</span></button>").join("");
+  $$("[data-quest]").forEach(b=>b.addEventListener("click",()=>loadQuest(+b.dataset.quest)));
+}
+function loadQuest(id){
+  const q=QUESTS.find(x=>x.id===id);if(!q)return;
+  activeQuest=id;start={...q.start};goal={...q.goal};rocks=[...q.rocks];program=[];
+  $("#builderMode").innerHTML="🏆 <b>Quest "+q.id+": "+q.name+"</b> — "+q.desc;
+  resetBot();drawProgram(-1);
+  builderMsg("Quest loaded! Build your program and press ▶ Run. Hint is on the Quests page if you get stuck.");
+  $("#questDetail").innerHTML="<h3>🏆 Quest "+q.id+": "+q.name+(stars["quest-"+q.id]?" ⭐ done!":"")+"</h3><p>"+q.desc+"</p>"+
+    '<div class="row"><button class="act" id="questGo">🧩 Open in Builder</button><button class="ghost" id="questHint">💡 Show hint</button></div>'+
+    '<div class="msg" id="questHintMsg">No hint shown yet — try first, hints are for when you are stuck!</div>';
+  $("#questGo").addEventListener("click",()=>showPage("builder"));
+  $("#questHint").addEventListener("click",()=>{$("#questHintMsg").innerHTML="💡 Hint: "+q.hint});
+  showPage("builder");
+}
+
+/* ---- Binary ---- */
+const BIT_VALUES=[16,8,4,2,1];let bits=[0,0,0,0,0], bitTimer=null;
+function drawBits(){
+  $("#bits").innerHTML=BIT_VALUES.map((v,i)=>
+    '<button class="bit'+(bits[i]?" on":"")+'" data-bit="'+i+'" aria-label="Bit worth '+v+', '+(bits[i]?"on":"off")+'">'+bits[i]+"<small>worth "+v+"</small></button>").join("");
+  $$("[data-bit]").forEach(b=>b.addEventListener("click",()=>{
+    const i=+b.dataset.bit;bits[i]=bits[i]?0:1;drawBits();
+  }));
+  const total=bits.reduce((s,b,i)=>s+b*BIT_VALUES[i],0);
+  $("#bitTotal").textContent=total;
+  const on=BIT_VALUES.filter((v,i)=>bits[i]);
+  $("#bitExplain").textContent=on.length
+    ?"Binary "+bits.join("")+" = "+on.join(" + ")+" = "+total
+    :"All bits off = 0. Tap a bit to turn it on!";
+  return total;
+}
+function bitTotal(){return bits.reduce((s,b,i)=>s+b*BIT_VALUES[i],0)}
+$("#bitsClear").addEventListener("click",()=>{bits=[0,0,0,0,0];drawBits()});
+$("#bitsAll").addEventListener("click",()=>{bits=[1,1,1,1,1];drawBits()});
+$("#bitsCount").addEventListener("click",()=>{
+  let n=0;clearInterval(bitTimer);
+  const show=()=>{bits=BIT_VALUES.map(v=>(n&v)?1:0);drawBits()};
+  show();
+  bitTimer=setInterval(()=>{n++;if(n>10){clearInterval(bitTimer);return}show()},reduced?150:700);
+});
+const BIN_TARGETS=[5,10,13,21,27];let binIdx=0;const binDone={};
+$("#binCheck").addEventListener("click",()=>{
+  const t=BIN_TARGETS[binIdx], total=bitTotal();
+  if(total===t){
+    binDone[t]=1;const n=Object.keys(binDone).length;
+    let extra="";
+    if(n>=3&&award("binary"))extra=" ⭐ Binary star earned!";
+    $("#binMsg").innerHTML="🎉 Correct! "+bits.join("")+" = "+t+". Targets made: "+n+" of 3 needed."+extra+" Tap Next target.";
+  }else{
+    $("#binMsg").innerHTML="🤔 You made "+total+", but the target is "+t+". "+(total<t?"You need "+(t-total)+" more — turn on a bigger bit.":"You are "+(total-t)+" over — turn a bit off.");
+  }
+});
+$("#binNext").addEventListener("click",()=>{
+  binIdx=(binIdx+1)%BIN_TARGETS.length;
+  $("#binTarget").textContent=BIN_TARGETS[binIdx];
+  $("#binMsg").textContent="New target: make "+BIN_TARGETS[binIdx]+" with the bits.";
+});
+
+/* ---- Quiz ---- */
+const QUIZ=[
+ {q:"What is coding?",o:["Giving a computer clear instructions in order","Shouting at a computer","A type of sandwich"],a:0,why:"Coding is a list of clear instructions, in the right order."},
+ {q:"A sequence means…",o:["Steps done in a random order","Steps done one after another, in order","Only one step ever"],a:1,why:"Sequence = steps in order, like socks before shoes."},
+ {q:"What does a loop do?",o:["Repeats instructions","Deletes your program","Makes the screen brighter"],a:0,why:"A loop repeats, so you write it once: repeat 5 times: clap."},
+ {q:"In the Builder, Move + Repeat ×3 makes Byte move…",o:["1 square","2 squares","3 squares"],a:2,why:"Repeat ×3 loops the block above it, so Move runs 3 times in total."},
+ {q:"IF it is raining THEN take an umbrella — this is a…",o:["Loop","Condition","Variable"],a:1,why:"A condition makes a choice: IF true, THEN… ELSE…"},
+ {q:"A bug in code is…",o:["A real insect in the computer","A mistake in the instructions","A secret level"],a:1,why:"A bug is a mistake. Finding and fixing it is debugging."},
+ {q:"In binary, 00101 equals…",o:["3","5","10"],a:1,why:"00101 = 4 + 1 = 5."},
+ {q:"A variable is…",o:["A named box that stores a value that can change","A robot dance","The end of a program"],a:0,why:"Like the score box: score can go up as you play."}
+];
+let quizAnswered={};
+function renderQuiz(){
+  const done=Object.keys(quizAnswered).length;
+  const right=QUIZ.filter((q,i)=>quizAnswered[i]===q.a).length;
+  let html=QUIZ.map((q,i)=>
+    '<div class="detail"><h3>Q'+(i+1)+". "+q.q+"</h3>"+
+    q.o.map((o,j)=>{
+      let cls="ghost quizopt";
+      if(quizAnswered[i]!==undefined){if(j===q.a)cls+=" right";else if(j===quizAnswered[i])cls+=" wrong"}
+      return '<button class="'+cls+'" data-q="'+i+'" data-o="'+j+'">'+o+"</button>";
+    }).join("")+
+    (quizAnswered[i]!==undefined?'<p class="muted">'+(quizAnswered[i]===q.a?"✅ Correct! ":"💡 Not quite. ")+q.why+"</p>":"")+
+    "</div>").join("");
+  if(done===QUIZ.length){
+    let extra="";
+    if(right>=6&&award("quiz"))extra=" ⭐ Quiz star earned!";
+    html+='<div class="msg">🏁 Quiz finished: you scored <b>'+right+" of "+QUIZ.length+"</b>."+
+      (right>=6?" Brilliant coding brain!"+extra:" Good try — revisit Learn, then restart the quiz to beat 6!")+"</div>";
+  }else{
+    html+='<p class="muted">Answered '+done+" of "+QUIZ.length+" · Correct so far: "+right+"</p>";
+  }
+  $("#quizBox").innerHTML=html;
+  $$(".quizopt").forEach(b=>b.addEventListener("click",()=>{
+    const i=+b.dataset.q;
+    if(quizAnswered[i]!==undefined)return;
+    quizAnswered[i]=+b.dataset.o;renderQuiz();
+  }));
+}
+$("#quizRestart").addEventListener("click",()=>{quizAnswered={};renderQuiz()});
+
+/* ---- init ---- */
+freePlay(false);drawBits();renderQuests();renderQuiz();renderStars();
+</script>
+</body></html>
